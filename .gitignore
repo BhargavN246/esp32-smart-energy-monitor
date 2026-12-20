@@ -1,0 +1,41 @@
+# PlatformIO / ESP-IDF build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+sdkconfig
+sdkconfig.old
+
+# CMake / host C++ build outputs
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+*.o
+*.a
+*.exe
+
+# Local secrets & TLS certificates (never commit real credentials)
+include/secrets.h
+*.key
+*.pem
+*.crt
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Logs & generated captures
+logs/
+*.csv
+!partitions.csv
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
